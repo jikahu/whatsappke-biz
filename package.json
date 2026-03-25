@@ -1,0 +1,29 @@
+{
+  "name": "whatsappke-biz",
+  "version": "1.0.0",
+  "description": "WhatsApp voice order automation backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "migrate": "node src/migrations/run.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "bullmq": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "ioredis": "latest",
+    "openai": "latest",
+    "pg": "latest",
+    "pino": "latest",
+    "pino-pretty": "latest",
+    "twilio": "latest"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
